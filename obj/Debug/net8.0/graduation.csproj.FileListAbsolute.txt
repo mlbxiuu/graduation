@@ -31,3 +31,4 @@ D:\TaiLieu\LTWNC\TN\graduation\graduation\obj\Debug\net8.0\refint\graduation.dll
 D:\TaiLieu\LTWNC\TN\graduation\graduation\obj\Debug\net8.0\graduation.pdb
 D:\TaiLieu\LTWNC\TN\graduation\graduation\obj\Debug\net8.0\graduation.genruntimeconfig.cache
 D:\TaiLieu\LTWNC\TN\graduation\graduation\obj\Debug\net8.0\ref\graduation.dll
+D:\TaiLieu\LTWNC\TN\graduation\graduation\obj\Debug\net8.0\graduation.sourcelink.json
